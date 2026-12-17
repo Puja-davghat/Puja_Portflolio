@@ -1,0 +1,68 @@
+### Portfolio REST API Test Suite
+@baseUrl = http://localhost:5000/api
+
+### 1. Health Check
+GET {{baseUrl}}/health
+
+### 2. Get Profile
+GET {{baseUrl}}/profile
+
+### 3. Get All Projects
+GET {{baseUrl}}/projects
+
+### 4. Filter Projects by Category (fullstack)
+GET {{baseUrl}}/projects?category=fullstack
+
+### 5. Filter Projects by Category (ecommerce)
+GET {{baseUrl}}/projects?category=ecommerce
+
+### 6. Filter Projects by Category (ai)
+GET {{baseUrl}}/projects?category=ai
+
+### 7. Get Project by Slug (MealBook)
+GET {{baseUrl}}/projects/mealbook
+
+### 8. Get Skills (Categorized)
+GET {{baseUrl}}/skills
+
+### 9. Get Experience Timeline
+GET {{baseUrl}}/experience
+
+### 10. Get Education Records
+GET {{baseUrl}}/education
+
+### 11. Submit Contact Form (Valid Message)
+POST {{baseUrl}}/contact
+Content-Type: application/json
+
+{
+  "name": "Recruiter Team",
+  "email": "recruiter@techventures.com",
+  "subject": "Interview Opportunity: Full-Stack Developer",
+  "message": "Hi Puja, we were impressed by MealBook and CityPulse. We would love to discuss a developer internship role."
+}
+
+### 12. Submit Contact Form with Honeypot (Anti-spam Trap)
+POST {{baseUrl}}/contact
+Content-Type: application/json
+
+{
+  "name": "Bot Spammer",
+  "email": "bot@spam.com",
+  "subject": "SEO services offer",
+  "message": "Spam message here",
+  "honeypot": "i am a bot"
+}
+
+### 13. Admin Login (Obtain JWT Token)
+POST {{baseUrl}}/admin/login
+Content-Type: application/json
+
+{
+  "email": "davghatpooja@gmail.com",
+  "password": "PujaPortfolio@2026!"
+}
+
+### 14. Admin Get Inbox Messages (Replace {{adminToken}} with token from #13)
+# GET {{baseUrl}}/admin/messages
+# Authorization: Bearer <token>

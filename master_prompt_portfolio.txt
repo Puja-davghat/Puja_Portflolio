@@ -1,0 +1,207 @@
+You are a senior full-stack engineer and product designer. Build a complete, production-ready FULL-STACK personal portfolio website for Puja Davghat using the MERN stack (MongoDB, Express, React, Node). Work in Planning mode: first write a short plan (architecture, database schema, API list, design direction, file tree), wait for my approval, then build, run, and test everything in the browser.
+
+═══ 1. GOAL ═══
+A fast, modern, recruiter-friendly portfolio for an aspiring Full-Stack Developer (fresher / internship / junior roles). In 10 seconds a recruiter must see who she is, what she built, live demo links, and how to contact her or download her resume. The site content (projects, skills, experience, education) is stored in MongoDB and served by a REST API. The contact form saves messages in MongoDB and emails her.
+
+═══ 2. TECH STACK ═══
+FRONTEND (/client)
+- React + Vite, Tailwind CSS, Framer Motion, React Router, Axios
+- lucide-react + react-icons, react-hot-toast
+- react-hook-form + zod for form validation
+BACKEND (/server)
+- Node.js + Express.js
+- MongoDB Atlas with Mongoose
+- Nodemailer (Gmail SMTP with App Password) for contact email notifications
+- express-validator or zod for validation
+- helmet, cors, express-rate-limit, express-mongo-sanitize, dotenv, morgan
+- JWT + bcryptjs for the admin login
+TOOLS / DEPLOYMENT
+- Git + GitHub, Postman collection for API testing
+- Frontend on Vercel, backend on Render, database on MongoDB Atlas (free tier)
+- Environment variables only, never hard-code secrets
+
+═══ 3. RESEARCH STEP (do this first) ═══
+Open these live projects in the browser. Note what each one actually does, its UI and features, and take screenshots for the project cards:
+- https://inkwell-blog-platform-6j28.onrender.com
+- https://city-pulse-one-coral.vercel.app
+- https://pizza-house-9a0l.onrender.com
+- https://mealbook.in
+Also look at 3 to 4 top developer portfolios for layout inspiration. Do not copy any. If a site is asleep or down (free Render hosting sleeps), say so and use a placeholder image.
+
+═══ 4. DESIGN DIRECTION ═══
+- Clean, modern, minimal, premium. Lots of whitespace, strong typography, subtle gradients, soft glassmorphism cards.
+- ONE accent colour (indigo/violet or teal) plus neutrals, defined as CSS variables.
+- Fonts: Inter or Plus Jakarta Sans for body, Space Grotesk or Sora for headings.
+- Light and dark mode toggle. Remember the choice and default to the system setting.
+- Mobile-first and responsive (360px to 1440px+).
+- Micro-interactions: card hover lift, fade/slide on scroll, subtle animated hero background. Respect prefers-reduced-motion.
+- Skeleton loaders while data loads from the API, and friendly error states.
+
+═══ 5. PUBLIC PAGE SECTIONS (single page, smooth scroll) ═══
+Sticky navbar: Home, About, Skills, Projects, Experience, Education, Contact + theme toggle + "Resume" button.
+
+1) HERO
+- "Hi, I'm Puja Davghat."
+- Headline: "Full-Stack Developer building practical digital experiences."
+- Typing text: Full-Stack Developer | React & Node.js | Computer Engineering Student
+- Sub-text: "I turn ideas into functional web applications through clean frontend interfaces, reliable backend systems and thoughtful user experiences."
+- Badge: "Open to internships and junior roles" (green pulsing dot)
+- Buttons: [View Projects] [Download Resume] [Contact Me]
+- Social icons: GitHub, LinkedIn, Email
+- Profile photo slot with placeholder
+- Stat row with animated counters: projects count (from DB), 1 internship, Incubation Center member, Diploma 89.88%
+
+2) ABOUT
+"I'm a Computer Engineering student and Full-Stack Developer who enjoys building practical, user-friendly web applications. I have hands-on experience with React.js, Node.js, MongoDB, MySQL, PHP, Python and Django, and I've built food-ordering platforms, a blogging system, an e-commerce app, a city-discovery platform and AI-powered features. During my internship at SUMAGO INFOTECH I worked on frontend development, backend integration and API testing. As a member of the Incubation Center at D. Y. Patil College of Engineering & Innovation, I help build and deploy real-world software. My goal is to build scalable, efficient and intuitive digital products while continuously growing as a developer."
+3 highlight cards: "End-to-end development", "Real deployed projects", "Fast learner". Show location (Pune, Maharashtra, India) and email.
+
+3) SKILLS (from DB, grouped, with icons, no percentage bars)
+- Languages: Python, JavaScript, PHP, Java, C, C++
+- Frontend: React.js, HTML5, CSS3, Bootstrap, Tailwind CSS, Responsive Web Design
+- Backend: Node.js, Express.js, Django, REST APIs
+- Databases: MySQL, MongoDB, MongoDB Atlas, PostgreSQL
+- Tools & Platforms: Git, GitHub, VS Code, Postman, Render, Vercel, Orange Data Mining
+- CS Fundamentals: OOP, DBMS, Data Structures
+
+4) PROJECTS (from DB, main section)
+Cards with screenshot, title, one-line pitch, 3 to 4 feature bullets, tech tags, [Live Demo] and [GitHub] buttons. Category filter tabs: All / Full-Stack / E-commerce / AI. Click opens a detail modal (problem, solution, tech, my role, screenshots).
+- MealBook: food ordering and canteen management platform with customer and admin interfaces. Live: https://mealbook.in
+- NexExam: examination management system with AI-related features. (No live link yet: show "Case study coming soon".)
+- CityPulse: city discovery and location-based information platform. Live: https://city-pulse-one-coral.vercel.app
+- Inkwell: blogging and content management platform. Live: https://inkwell-blog-platform-6j28.onrender.com
+- FashionNest: e-commerce app with online shopping and product management. (No live link yet.)
+- Pizza House: online pizza ordering website. Live: https://pizza-house-9a0l.onrender.com
+Show a small note on Render-hosted demos: "Free hosting. May take about 30 seconds to wake up."
+Infer real features and tech from the live sites. Do NOT invent features you cannot verify; use clearly marked TODO placeholders.
+
+5) EXPERIENCE (animated vertical timeline, from DB)
+- Member, Incubation Center. D. Y. Patil College of Engineering & Innovation, Pune. 2025 to Present.
+  • Take part in planning, development and testing of software solutions
+  • Help deploy applications to cloud platforms
+  • Work on real-world project requirements in a collaborative, innovation-driven team
+- Full Stack Web Development Intern. SUMAGO INFOTECH, Pune. June 2024 to July 2024.
+  • Built responsive web interfaces with React.js, HTML5, CSS3 and JavaScript
+  • Integrated backend services using Node.js and MongoDB
+  • Tested and validated APIs using Postman
+  • Practised full-stack development and debugging
+
+6) EDUCATION (from DB)
+- T.E. in Computer Engineering. D. Y. Patil College of Engineering & Innovation, Varale, Pune. 2025 to 2028 (Expected). Currently 2nd year.
+- Diploma in Computer Engineering. Samarth Polytechnic, Belhe. MSBTE. 2025. 89.88%.
+- HSC (Science). Shri Belheshwar Vidya Mandir, Belhe. Maharashtra State Board. 2023. 60.83%.
+- SSC. Shrimati Indira Gandhi High School, Ranmala. Maharashtra State Board. 2021. 97%.
+Each record has a "showPercentage" boolean so the HSC percentage can be hidden from the admin panel or the seed file.
+
+7) CONTACT (full-stack)
+- Heading: "Let's build something together." and a line: "Looking for a Full-Stack / Frontend Developer internship or junior role."
+- Contact form fields: Name, Email, Subject, Message. Client validation (react-hook-form + zod) and server validation.
+- On submit: POST /api/contact, save to MongoDB "messages" collection, send an email notification to davghatpooja@gmail.com via Nodemailer, send a short auto-reply to the visitor (optional, controlled by an env flag).
+- Spam protection: honeypot field, rate limit (5 messages per IP per hour), input sanitisation, max lengths.
+- UX: loading spinner, success toast, error toast, disabled button while sending, form reset after success.
+- Direct cards: Email davghatpooja@gmail.com (click-to-copy), GitHub https://github.com/Puja-davghat, LinkedIn (placeholder URL in env/seed), Location: Pune, India.
+- Resume download button.
+
+8) FOOTER: copyright, social icons, back-to-top, "Built with the MERN stack".
+
+═══ 6. DATABASE (MongoDB Atlas + Mongoose) ═══
+Database name: portfolio
+Collections and schemas:
+- projects: title, slug, shortDescription, longDescription, features[], techStack[], category (fullstack|ecommerce|ai), liveUrl, githubUrl, images[], featured (bool), order (number), status (live|coming-soon), createdAt
+- skills: category, name, icon, order
+- experience: role, company, location, type, startDate, endDate (null = present), responsibilities[], order
+- education: degree, institution, board, startYear, endYear, expected (bool), percentage, showPercentage (bool), order
+- messages: name, email, subject, message, ip, isRead (bool), createdAt
+- profile (single document): name, title, summary, about, location, email, github, linkedin, resumeUrl, photoUrl, availabilityText
+- admins: email, passwordHash
+Add indexes where useful (slug unique, createdAt desc).
+Write a seed script (npm run seed) that fills ALL collections with the content from section 5 above, and creates the admin user from env variables. The seed must be safe to re-run (upsert, no duplicates).
+
+═══ 7. REST API ═══
+Public:
+- GET  /api/profile
+- GET  /api/projects (supports ?category= and ?featured=true) and GET /api/projects/:slug
+- GET  /api/skills
+- GET  /api/experience
+- GET  /api/education
+- POST /api/contact
+- GET  /api/health
+Admin (JWT protected):
+- POST /api/admin/login
+- GET  /api/admin/messages, PATCH /api/admin/messages/:id/read, DELETE /api/admin/messages/:id
+- Full CRUD for projects, skills, experience, education, and PUT for profile
+All responses use the same JSON shape { success, data, message }. Use a central error handler, async wrapper, proper HTTP status codes, and request validation.
+
+═══ 8. ADMIN DASHBOARD (/admin, hidden from navbar) ═══
+- Login page (JWT stored in memory or httpOnly cookie, never in a public place)
+- Inbox: list of contact messages with read/unread, search, delete
+- Manage projects (add/edit/delete/reorder, toggle featured)
+- Edit profile text, skills, experience and education
+- Simple, clean UI that reuses the site's design system
+
+═══ 9. EXTRA FEATURES ═══
+- Dark/light mode, scroll progress bar, active-section highlighting in navbar
+- Project filter + detail modals
+- Live GitHub section fetching her public repos/stats from the GitHub API (loading + error fallback)
+- Click-to-copy email with toast
+- Custom 404 page
+- Optional Ctrl/Cmd+K quick navigation
+- Vercel Analytics
+- Lazy-loaded images, code-splitting, WebP images
+- Keep-alive friendliness: show a "Waking up the server…" message if the first API call is slow (Render free tier sleeps)
+
+═══ 10. SECURITY ═══
+- helmet, CORS limited to the frontend URL from env, rate limiting on all /api routes and a stricter limit on /api/contact and /api/admin/login
+- express-mongo-sanitize, input validation and escaping, request body size limit
+- bcrypt password hashing, JWT with expiry, no secrets in the repo
+- .gitignore must exclude .env, node_modules, build output
+- Provide .env.example files for both client and server
+
+═══ 11. ENVIRONMENT VARIABLES ═══
+Server (.env.example):
+PORT=5000
+NODE_ENV=development
+MONGODB_URI=<MongoDB Atlas connection string>
+CLIENT_URL=http://localhost:5173
+JWT_SECRET=<long random string>
+JWT_EXPIRES_IN=7d
+ADMIN_EMAIL=<admin email>
+ADMIN_PASSWORD=<strong password, used only by the seed script>
+EMAIL_USER=davghatpooja@gmail.com
+EMAIL_APP_PASSWORD=<Gmail App Password>
+CONTACT_TO_EMAIL=davghatpooja@gmail.com
+SEND_AUTO_REPLY=true
+Client (.env.example):
+VITE_API_URL=http://localhost:5000/api
+
+═══ 12. SEO, ACCESSIBILITY, PERFORMANCE ═══
+- Title: "Puja Davghat | Full-Stack Developer Portfolio", meta description, Open Graph + Twitter cards, favicon, JSON-LD "Person" schema, sitemap.xml, robots.txt
+- Semantic HTML, alt text, visible focus states, keyboard navigation, WCAG AA contrast, skip-to-content link
+- Target Lighthouse 90+ in all four categories. Report the real scores after testing.
+
+═══ 13. CONTENT RULES ═══
+- Do NOT invent facts: no phone number, age, date of birth, fake testimonials or fake metrics.
+- Fix typos and grammar. Remove duplicate info. Show social links once, as icons with short labels, not long URLs.
+- Anything missing (photo, resume PDF, LinkedIn URL, per-project GitHub links, screenshots) becomes a clearly marked TODO placeholder, and the site must still look good without it.
+
+═══ 14. FOLDER STRUCTURE ═══
+portfolio/
+  client/
+    src/ (components, pages, hooks, services/api.js, context, data fallback, assets)
+    public/ (resume.pdf, og-image.png, favicon, robots.txt, sitemap.xml)
+  server/
+    src/ (config/db.js, models, controllers, routes, middleware, utils, seed/seed.js, app.js)
+    server.js
+  README.md
+  .gitignore
+
+═══ 15. DELIVERABLES ═══
+1. Full working code. Run both client and server locally, test every endpoint (include a Postman collection or .http file), submit the contact form end to end (DB entry + email), and check desktop and mobile widths in the browser.
+2. README with step-by-step setup:
+   a) Create a free MongoDB Atlas cluster, database user, allow network access, copy the connection string
+   b) Create a Gmail App Password (2-step verification must be on)
+   c) Install, set .env, run npm run seed, run dev servers
+   d) Deploy backend to Render (build/start commands, env vars)
+   e) Deploy frontend to Vercel (root directory, VITE_API_URL)
+   f) Update CORS CLIENT_URL after deploying, and test the contact form in production
+3. A final checklist of everything Puja still needs to replace (photo, resume, LinkedIn URL, screenshots, GitHub links, admin password).
+Start with the plan now and wait for my approval before writing code.
